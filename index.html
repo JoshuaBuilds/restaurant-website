@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SAVORA — A memorable dining experience, made with passion.">
+    <title>SAVORA | A Taste Worth Remembering</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <div class="announcement">
+        <p>Good food. Great moments. <span>Welcome to SAVORA.</span></p>
+    </div>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">SAVORA<span>.</span></a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#menu">Our Menu</a>
+                <a href="#story">Our Story</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-button" id="openCart" aria-label="Open shopping cart">
+                    <i data-lucide="shopping-bag"></i>
+                    <span>Cart</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+                <span class="eyebrow hero-eyebrow">
+                    <span class="eyebrow-line"></span>
+                    THE ART OF GOOD FOOD
+                </span>
+
+                <h1>
+                    Discover the art of
+                    <span class="typing-wrapper">
+                        <em id="typingText">delicious dining.</em><span class="typing-cursor">|</span>
+                    </span>
+                </h1>
+
+                <p>
+                    Exceptional flavours, beautiful moments and unforgettable
+                    experiences. Welcome to a place where every meal matters.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">
+                        Explore Our Menu <i data-lucide="arrow-up-right"></i>
+                    </a>
+                    <a href="#story" class="btn btn-outline">Discover Our Story</a>
+                </div>
+
+                <div class="hero-note">
+                    <span class="hero-note-line"></span>
+                    FRESH INGREDIENTS. EXCEPTIONAL TASTE.
+                </div>
+            </div>
+
+            <div class="hero-bottom">
+                <span>01 — 04</span>
+                <span>SCROLL TO DISCOVER</span>
+                <i data-lucide="arrow-down"></i>
+            </div>
+        </section>
+
+        <!-- INTRO -->
+        <section class="intro-section section-padding">
+            <div class="container intro-grid">
+                <div class="intro-label">
+                    <span class="eyebrow">WELCOME TO SAVORA</span>
+                </div>
+
+                <div class="intro-content">
+                    <h2>More than a meal.<br><em>It's an experience.</em></h2>
+                    <p>
+                        We believe great food brings people together. From carefully
+                        selected ingredients to thoughtful preparation, every detail
+                        is designed to make your dining experience special.
+                    </p>
+                    <a href="#story" class="text-link">
+                        Get to know us <i data-lucide="arrow-up-right"></i>
+                    </a>
+                </div>
+
+                <div class="intro-number">
+                    <span>01</span>
+                    <p>OUR<br>PHILOSOPHY</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MENU -->
+        <section class="menu-section section-padding" id="menu">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">MADE WITH PASSION</span>
+                        <h2>Explore our <em>menu.</em></h2>
+                    </div>
+                    <p>
+                        Discover thoughtfully prepared favourites made to satisfy
+                        every craving.
+                    </p>
+                </div>
+
+                <div class="menu-toolbar">
+                    <div class="category-list" id="categoryList">
+                        <button class="category-btn active" data-category="All">All</button>
+                        <button class="category-btn" data-category="Main">Main dishes</button>
+                        <button class="category-btn" data-category="Rice">Rice</button>
+                        <button class="category-btn" data-category="Sides">Sides</button>
+                        <button class="category-btn" data-category="Drinks">Drinks</button>
+                    </div>
+
+                    <label class="search-box">
+                        <i data-lucide="search"></i>
+                        <input type="search" id="menuSearch" placeholder="Search menu...">
+                    </label>
+                </div>
+
+                <div class="menu-grid" id="menuGrid">
+                    <!-- Menu items are generated by JavaScript -->
+                </div>
+
+                <div class="menu-footer">
+                    <p>Freshly prepared. Beautifully served.</p>
+                    <span>ALL PRICES ARE IN NIGERIAN NAIRA</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURE -->
+        <section class="feature-section">
+            <div class="feature-image"></div>
+
+            <div class="feature-content">
+                <span class="eyebrow">THE SAVORA EXPERIENCE</span>
+                <h2>Every flavour tells <em>a story.</em></h2>
+                <p>
+                    Food should be more than something you eat. It should be
+                    something you remember. Come for the flavour, stay for the
+                    experience.
+                </p>
+                <a href="#menu" class="btn btn-light">
+                    Find Your Favourite <i data-lucide="arrow-up-right"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- STORY -->
+        <section class="story-section section-padding" id="story">
+            <div class="container story-grid">
+                <div class="story-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85"
+                        alt="Beautifully presented restaurant dining table">
+                    <div class="story-image-tag">
+                        <span>THE SAVORA WAY</span>
+                        <strong>Made with care.</strong>
+                    </div>
+                </div>
+
+                <div class="story-content">
+                    <span class="eyebrow">A LITTLE ABOUT US</span>
+                    <h2>Good food is<br><em>our language.</em></h2>
+                    <p>
+                        At SAVORA, we celebrate the joy of eating well. We bring
+                        together flavour, creativity and attention to detail to
+                        create meals worth sharing.
+                    </p>
+                    <p>
+                        Whether you're stopping by for a quick bite or enjoying a
+                        special moment, we want every visit to feel memorable.
+                    </p>
+
+                    <div class="story-points">
+                        <div>
+                            <i data-lucide="leaf"></i>
+                            <span>Quality ingredients</span>
+                        </div>
+                        <div>
+                            <i data-lucide="chef-hat"></i>
+                            <span>Thoughtful preparation</span>
+                        </div>
+                        <div>
+                            <i data-lucide="heart"></i>
+                            <span>Made with passion</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUOTE -->
+        <section class="quote-section">
+            <div class="container quote-content">
+                <span class="quote-mark">“</span>
+                <h2>Great food creates<br><em>beautiful memories.</em></h2>
+                <p>THE SAVORA PHILOSOPHY</p>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="container contact-grid">
+                <div>
+                    <span class="eyebrow">LET'S MAKE IT A GOOD MEAL</span>
+                    <h2>Your next favourite<br><em>meal awaits.</em></h2>
+                </div>
+
+                <div class="contact-info">
+                    <p>
+                        Ready to order something delicious? Explore our menu,
+                        add your favourites to the cart and send your order directly
+                        to us on WhatsApp.
+                    </p>
+                    <button class="btn btn-primary" id="contactOrder">
+                        Order on WhatsApp <i data-lucide="message-circle"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div>
+                <a href="#" class="logo footer-logo">SAVORA<span>.</span></a>
+                <p>Good food. Great moments. Always.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#story">Our Story</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <a href="#home" class="back-top">
+                Back to top <i data-lucide="arrow-up"></i>
+            </a>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>© <span id="year"></span> SAVORA. All rights reserved.</p>
+            <p>CRAFTED FOR GOOD TASTE.</p>
+        </div>
+    </footer>
+
+    <!-- CART OVERLAY -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- CART DRAWER -->
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <div>
+                <span class="eyebrow">YOUR SELECTION</span>
+                <h2>Your <em>cart.</em></h2>
+            </div>
+            <button class="close-cart" id="closeCart" aria-label="Close cart">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items are generated by JavaScript -->
+        </div>
+
+        <div class="cart-bottom">
+            <div class="cart-subtotal">
+                <span>Total</span>
+                <strong id="cartTotal">₦0</strong>
+            </div>
+            <p class="cart-disclaimer">Delivery charges, if applicable, are not included.</p>
+            <button class="btn btn-primary checkout-btn" id="checkoutBtn">
+                Checkout on WhatsApp <i data-lucide="message-circle"></i>
+            </button>
+            <button class="continue-shopping" id="continueShopping">
+                Continue shopping
+            </button>
+        </div>
+    </aside>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast">
+        <i data-lucide="check-circle"></i>
+        <span id="toastMessage">Added to cart</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
